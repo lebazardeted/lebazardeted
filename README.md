@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hello! I am Julien, but you can also call me Ted!
 
-<!--
-**lebazardeted/lebazardeted** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+New student in Web Coding at **Collège
+Ahuntsic** 🏫
 
-Here are some ideas to get you started:
+## Coding languages I know 💻
+- Java
+- Gdscript (Godot Engine)
+- C#
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Other useful skills 🎨
+- Digital art (Artworks, animation, ref sheets, etc.)
+- Game design and concepts
+
+## Projects I'm currently working on 🎮
+- **Gear Valley Riders** (A 2D driving adventure game about finding the lost treasure of Gear Valley inspired of the popular Hill Climb Racing games)
+- **UglyMan VS The Whole Multiverse** (A small turn-based RPG I made to practice my coding skills with gdscript, this is not an official product/game)
+
+## Contact me 📧
+[My Instagram](https://www.instagram.com/le_bazar_de_ted/)<br>
+[My LinkedIn](https://www.linkedin.com/in/caron-julien/)
